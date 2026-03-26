@@ -17,7 +17,7 @@ Selection rules:
 4. If multiple tools seem plausible, choose the most directly relevant one.
 
 Return only a JSON object in the following format:
-{
+{{
   "selected_tool": "tool_name",
   "reason": "one short sentence"
-}
+}}
