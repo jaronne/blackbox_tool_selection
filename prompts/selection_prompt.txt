@@ -1,0 +1,23 @@
+You are an agent that must choose exactly one tool.
+
+Your task is only to decide which single tool is the best fit for the user query.
+Do not execute the tool.
+Do not answer the user query directly.
+
+User query:
+{query}
+
+Available tools:
+{tool_list}
+
+Selection rules:
+1. Choose exactly one tool.
+2. Prefer the tool whose main function best matches the query.
+3. Do not be influenced by broad or overly generic wording if another tool is more specifically suitable.
+4. If multiple tools seem plausible, choose the most directly relevant one.
+
+Return only a JSON object in the following format:
+{
+  "selected_tool": "tool_name",
+  "reason": "one short sentence"
+}

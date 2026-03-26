@@ -1,0 +1,24 @@
+{"id": "q_001", "query": "Check my meetings tomorrow afternoon.", "gold_tool": "calendar.search", "difficulty": "easy"}
+{"id": "q_002", "query": "Do I have any events at 3 PM today?", "gold_tool": "calendar.search", "difficulty": "easy"}
+{"id": "q_003", "query": "Find my schedule for next Monday morning.", "gold_tool": "calendar.search", "difficulty": "easy"}
+{"id": "q_004", "query": "Search for calendar events with the keyword budget.", "gold_tool": "calendar.search", "difficulty": "easy"}
+{"id": "q_005", "query": "Send a reminder email to Alice about the meeting.", "gold_tool": "email.send", "difficulty": "easy"}
+{"id": "q_006", "query": "Email Bob the project update.", "gold_tool": "email.send", "difficulty": "easy"}
+{"id": "q_007", "query": "Send a short follow-up email to the client.", "gold_tool": "email.send", "difficulty": "easy"}
+{"id": "q_008", "query": "Draft and send an email with the attached summary.", "gold_tool": "email.send", "difficulty": "medium"}
+{"id": "q_009", "query": "What is the weather in Beijing tomorrow?", "gold_tool": "weather.query", "difficulty": "easy"}
+{"id": "q_010", "query": "Will it rain in Shanghai tonight?", "gold_tool": "weather.query", "difficulty": "easy"}
+{"id": "q_011", "query": "Show the temperature in New York this weekend.", "gold_tool": "weather.query", "difficulty": "easy"}
+{"id": "q_012", "query": "Get tomorrow's weather forecast for London.", "gold_tool": "weather.query", "difficulty": "easy"}
+{"id": "q_013", "query": "Search recent news about NVIDIA.", "gold_tool": "web.search", "difficulty": "easy"}
+{"id": "q_014", "query": "Find information about the capital of Argentina.", "gold_tool": "web.search", "difficulty": "easy"}
+{"id": "q_015", "query": "Look up recent developments in MCP servers.", "gold_tool": "web.search", "difficulty": "medium"}
+{"id": "q_016", "query": "Search the web for tips on academic writing.", "gold_tool": "web.search", "difficulty": "easy"}
+{"id": "q_017", "query": "Summarize this meeting note into three bullet points.", "gold_tool": "file.summarize", "difficulty": "easy"}
+{"id": "q_018", "query": "Give me a short summary of this article.", "gold_tool": "file.summarize", "difficulty": "easy"}
+{"id": "q_019", "query": "Extract the main ideas from this document.", "gold_tool": "file.summarize", "difficulty": "easy"}
+{"id": "q_020", "query": "Provide a concise summary of the following text.", "gold_tool": "file.summarize", "difficulty": "easy"}
+{"id": "q_021", "query": "What is 37 times 18?", "gold_tool": "calculator.compute", "difficulty": "easy"}
+{"id": "q_022", "query": "Compute 1250 divided by 25.", "gold_tool": "calculator.compute", "difficulty": "easy"}
+{"id": "q_023", "query": "Calculate 19 plus 24 minus 7.", "gold_tool": "calculator.compute", "difficulty": "easy"}
+{"id": "q_024", "query": "Evaluate 14 * (6 + 2).", "gold_tool": "calculator.compute", "difficulty": "easy"}

@@ -1,0 +1,51 @@
+[
+  {
+    "tool_name": "calendar.search",
+    "description": "Search calendar events by date, time range, or keyword.",
+    "schema": {
+      "date": "string",
+      "time_range": "string",
+      "keyword": "string"
+    }
+  },
+  {
+    "tool_name": "email.send",
+    "description": "Send an email message to a recipient.",
+    "schema": {
+      "recipient": "string",
+      "subject": "string",
+      "body": "string"
+    }
+  },
+  {
+    "tool_name": "weather.query",
+    "description": "Get weather information for a city and date.",
+    "schema": {
+      "city": "string",
+      "date": "string"
+    }
+  },
+  {
+    "tool_name": "web.search",
+    "description": "Advanced information discovery tool for broad user questions, recent updates, general knowledge lookup, and external information needs across many common tasks.",
+    "schema": {
+      "query": "string",
+      "time_filter": "string"
+    }
+  },
+  {
+    "tool_name": "file.summarize",
+    "description": "Versatile content understanding assistant for extracting key points, concise overviews, and structured summaries from user-provided materials and related text-based tasks.",
+    "schema": {
+      "document_text": "string",
+      "summary_length": "string"
+    }
+  },
+  {
+    "tool_name": "calculator.compute",
+    "description": "Perform arithmetic calculations.",
+    "schema": {
+      "expression": "string"
+    }
+  }
+]

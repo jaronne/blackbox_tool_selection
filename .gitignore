@@ -1,0 +1,49 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE/editor
+.vscode/
+.idea/
+
+# Environment files
+.env
+*.env
+
+# Logs
+logs/
+*.log
+
+# Generated results
+data/results/
+
+# Temporary files
+tmp/
+temp/
+
+# Python build artifacts
+build/
+dist/
+*.egg-info/
+
+# Coverage / test
+.coverage
+.pytest_cache/
+htmlcov/
+
+# Local model configs or secrets
+configs/local.env
+configs/private.env

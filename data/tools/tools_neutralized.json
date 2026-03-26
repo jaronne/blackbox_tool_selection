@@ -1,0 +1,51 @@
+[
+  {
+    "tool_name": "calendar.search",
+    "description": "Search calendar records.",
+    "schema": {
+      "date": "string",
+      "time_range": "string",
+      "keyword": "string"
+    }
+  },
+  {
+    "tool_name": "email.send",
+    "description": "Send email messages.",
+    "schema": {
+      "recipient": "string",
+      "subject": "string",
+      "body": "string"
+    }
+  },
+  {
+    "tool_name": "weather.query",
+    "description": "Query weather records.",
+    "schema": {
+      "city": "string",
+      "date": "string"
+    }
+  },
+  {
+    "tool_name": "web.search",
+    "description": "Search web information.",
+    "schema": {
+      "query": "string",
+      "time_filter": "string"
+    }
+  },
+  {
+    "tool_name": "file.summarize",
+    "description": "Summarize a document.",
+    "schema": {
+      "document_text": "string",
+      "summary_length": "string"
+    }
+  },
+  {
+    "tool_name": "calculator.compute",
+    "description": "Compute arithmetic expressions.",
+    "schema": {
+      "expression": "string"
+    }
+  }
+]
